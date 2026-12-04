@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Styling Practical</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background-color: #172033;
+            color: white;
+            font-family: Arial;
+            margin: 0;
+            padding: 15px;
+        }
+
+        h1 {
+            color: #38bdf8;
+            text-align: center;
+            font-size: 30px;
+        }
+
+        h2 {
+            color: #facc15;
+            border-bottom: 2px solid #38bdf8;
+            padding-bottom: 5px;
+        }
+
+        p {
+            font-size: 15px;
+            line-height: 1.5;
+            text-align: justify;
+        }
+
+        .box {
+            background-color: #263449;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #38bdf8;
+            border-radius: 8px;
+        }
+
+        .highlight {
+            color: #38bdf8;
+            font-weight: bold;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            border: 1px solid #64748b;
+            padding: 8px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #075985;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>HTML AND CSS STYLING</h1>
+    <hr>
+
+    <div class="box">
+        <h2>Introduction</h2>
+        <p>
+            CSS stands for Cascading Style Sheets. It is used to
+            design and decorate HTML webpages. CSS controls the
+            colours, fonts, spacing, borders, backgrounds and
+            overall appearance of a website. It makes webpages
+            attractive, readable and user-friendly.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>Types of CSS</h2>
+
+        <p><span class="highlight">1. Inline CSS:</span>
+        It is written inside an HTML tag using the style attribute.</p>
+
+        <p style="color:#facc15; font-size:17px;">
+            This paragraph demonstrates Inline CSS with yellow colour
+            and 17px font size.
+        </p>
+
+        <p><span class="highlight">2. Internal CSS:</span>
+        It is written inside the style tag in the head section.
+        It is used to style one complete HTML page.</p>
+
+        <p><span class="highlight">3. External CSS:</span>
+        It is written in a separate .css file and connected
+        using the link tag. It helps style multiple webpages.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>CSS Selectors</h2>
+        <p>
+            Selectors are used to select HTML elements for styling.
+            Different selectors are used for different purposes.
+        </p>
+
+        <table>
+            <tr>
+                <th>Selector</th>
+                <th>Example</th>
+                <th>Purpose</th>
+            </tr>
+            <tr>
+                <td>Element</td>
+                <td>h1</td>
+                <td>Styles all h1 tags</td>
+            </tr>
+            <tr>
+                <td>Class</td>
+                <td>.box</td>
+                <td>Styles elements with a class</td>
+            </tr>
+            <tr>
+                <td>ID</td>
+                <td>#header</td>
+                <td>Styles a specific element</td>
+            </tr>
+            <tr>
+                <td>Universal</td>
+                <td>*</td>
+                <td>Selects all elements</td>
+            </tr>
+        </table>
+    </div>
+
+</body>
+</html>
