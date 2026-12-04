@@ -1,166 +1,166 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>College Student Portal</title>
+    <title>Student Registration Form</title>
 </head>
-<body bgcolor="#f0f5ff" style="font-family: Arial; color: #222;">
-<header style="background-color: navy; color: white; text-align: center;
-padding: 8px;">
+<body bgcolor="#f0f5ff">
+    <h1 align="center" style="background-color: navy; color: white;">
+        STUDENT REGISTRATION FORM
+    </h1>
 
-     <h2>CHITKARA UNIVERSITY - COLLEGE PORTAL</h2>
-
-</header>
-
-<nav style="background-color: #dce6ff; padding: 12px; text-align: center;">
-
-     <a href="#home">Home</a> |
-
-     <a href="#courses">Courses</a> |
-
-    <a href="#notices">Notices</a> |
-    <a href="#services">Student Services</a> |
-    <a href="#contact">Contact</a>
-</nav>
-<main>
-<section id="home">
-    <h2>Welcome to the College Portal</h2>
+    <hr>
+    <h3>1. Personal Details</h3>
     <p>
+        <b>Instructions:</b> Enter your correct personal information.
+        Your name, email and phone number will help identify your student
+        record. Use an active email address and a valid mobile number.
+    </p>
+    <table width="100%" cellpadding="6">
+        <tr>
+            <td width="50%">Full Name:<br>
+                <input type="text" name="name" size="30"
+                placeholder="Enter full name"><br>
+                <small>Write your name as it appears on official
+documents.</small>
+            </td>
+            <td>Email Address:<br>
+                <input type="email" name="email" size="30"
+                placeholder="example@gmail.com"><br>
+                <small>Use an email address that you check regularly.</small>
+            </td>
+        </tr>
+        <tr>
+            <td>Phone Number:<br>
+                <input type="tel" name="phone" size="30"
+                placeholder="Enter mobile number"><br>
+                <small>Provide a contact number for important
+updates.</small>
+            </td>
+            <td>Date of Birth:<br>
+                <input type="date" name="dob"><br>
+                <small>Select your correct date of birth.</small>
+            </td>
+        </tr>
+        <tr>
+            <td>Create Password:<br>
+                <input type="password" name="password" size="30"
+                placeholder="Create password"><br>
+                <small>Choose a password that is difficult to guess.</small>
+            </td>
+            <td>Gender:<br>
 
-         Welcome to the college portal, a common platform for students to
-         find academic information, course details, announcements and
-         useful student services. It helps students stay updated with
-         college activities and important academic information.
+
+                 <input type="radio" name="gender"> Male
+                 <input type="radio" name="gender"> Female
+                 <input type="radio" name="gender"> Other<br>
+                 <small>Select one suitable option.</small>
+             </td>
+         </tr>
+         <tr>
+             <td>Father's Name:<br>
+                 <input type="text" name="father" size="30"
+                 placeholder="Enter father's name"><br>
+                 <small>Enter the name of your parent or guardian.</small>
+             </td>
+             <td>Blood Group:<br>
+                 <select name="blood">
+                     <option>Select Blood Group</option>
+                     <option>A+</option>
+                     <option>A-</option>
+                     <option>B+</option>
+                     <option>B-</option>
+                     <option>O+</option>
+                     <option>O-</option>
+                     <option>AB+</option>
+                     <option>AB-</option>
+                 </select><br>
+                 <small>Select your known blood group, if available.</small>
+             </td>
+         </tr>
+     </table>
+     <hr>
+     <h3>2. Academic Details</h3>
+     <p>
+         <b>Instructions:</b> Add your educational information to help
+         the college understand your academic background. Select the
+         course you are studying and enter your previous results.
+     </p>
+     <table width="100%" cellpadding="6">
+         <tr>
+             <td width="50%">Select Course:<br>
+                 <select name="course">
+                     <option>Select Course</option>
+                     <option>B.Tech CSE</option>
+                     <option>B.Tech IT</option>
+                     <option>BCA</option>
+                     <option>BBA</option>
+                 </select><br>
+                 <small>Choose your current course of study.</small>
+             </td>
+             <td>Previous Qualification:<br>
+                 <select name="qualification">
+                     <option>Select Qualification</option>
+                     <option>10th Passed</option>
+                     <option>12th Passed</option>
+                     <option>Diploma</option>
+                 </select><br>
+                 <small>Select your highest completed qualification.</small>
+             </td>
+
+
+            </tr>
+            <tr>
+                <td>Roll Number:<br>
+                    <input type="text" name="roll" size="30"
+                    placeholder="Enter roll number"><br>
+                    <small>Enter your college roll number, if assigned.</small>
+                </td>
+                <td>12th Percentage:<br>
+                    <input type="number" name="percentage" min="0" max="100"
+                    placeholder="Enter percentage"><br>
+                    <small>Enter your percentage out of 100.</small>
+                </td>
+            </tr>
+            <tr>
+                <td>Admission Year:<br>
+                    <select name="year">
+                        <option>Select Year</option>
+
+                       <option>2025</option>
+
+                       <option>2026</option>
+
+                       <option>2027</option>
+
+                </select><br>
+                <small>Select the year in which you joined college.</small>
+            </td>
+            <td>Mode of Study:<br>
+                <input type="radio" name="mode"> Regular
+                <input type="radio" name="mode"> Distance<br>
+                <small>Choose the mode in which you attend your
+course.</small>
+            </td>
+        </tr>
+    </table>
+    <hr>
+    <h3>4. Feedback and Suggestions</h3>
+    <p>
+        Your feedback helps us understand student expectations.
+        You can mention your learning goals, activities you want
+        to join, or suggestions for improving college life.
+    </p>
+    <textarea name="feedback" rows="3" cols="65"
+    placeholder="Write your feedback or suggestions here"></textarea>
+    <p align="center">
+        <input type="submit" value="Submit Form">
+
+            &nbsp;&nbsp;
+
+            <input type="reset" value="Reset Form">
 
      </p>
-     <button>
 
-         Explore Portal
-
-     </button>
-
-     <button >
-
-         Get Help
-
-    </button>
-</section>
-<hr>
-<table width="100%" cellpadding="10" border="1">
-
-     <tr>
-         <td width="50%">
-             <section id="courses">
-                 <h3>Academic Courses</h3>
-
-                 <ul>
-                     <li>C Programming - Basic programming and logic
-building.</li>
-
-                    <li>Web Technologies - HTML and webpage development.</li>
-
-                    <li>Mathematics - Logic, calculations and problem-
-solving.</li>
-
-                    <li>Computer Fundamentals - Introduction to computer
-systems.</li>
-
-                </ul>
-                <button >
-                    View Syllabus
-                </button>
-            </section>
-        </td>
-        <td width="50%" valign="top">
-            <section id="notices">
-                <h3>Latest Notices</h3>
-
-                 <ul>
-                     <li>Attend classes according to the timetable.</li>
-
-                    <li>Complete practical files before submission
-dates.</li>
-
-                    <li>Check examination schedules and instructions.</li>
-
-                    <li>Participate in college events and competitions.</li>
-
-                 </ul>
-                 <button>
-                     View Notices
-                 </button>
-             </section>
-         </td>
-     </tr>
-     <tr>
-         <td >
-             <section id="services">
-                 <h3>Student Services</h3>
-
-                 <ul>
-                     <li>Library - Books and study material.</li>
-
-                    <li>Examinations - Exam-related information.</li>
-
-                    <li>Faculty Support - Guidance from teachers.</li>
-
-
-
-                      <li>Technical Support - Help with portal-related
-issues.</li>
-
-                </ul>
-                <button onclick="alert('Contact the relevant college office
-for student services.')">
-                    Student Help
-                </button>
-            </section>
-        </td>
-        <td>
-            <section>
-                <h3>Campus Activities</h3>
-
-                  <ul>
-                      <li>Coding competitions and hackathons.</li>
-
-                      <li>Sports and fitness activities.</li>
-
-                      <li>Cultural festivals and celebrations.</li>
-
-                      <li>Workshops and skill-development sessions.</li>
-
-                 </ul>
-                 <button>
-                     Explore Activities
-                 </button>
-             </section>
-         </td>
-    </tr>
-</table>
-<hr>
-<section id="contact">
-    <h3>Contact and Support</h3>
-    <p>
-         For academic queries, timetable information or other assistance,
-         students should contact their faculty or the appropriate college
-office.
-    </p>
-
-     <p>
-           <b>Official Website:</b>
-           <a href="https://www.chitkara.edu.in/" target="_blank">
-               Chitkara University
-           </a>
-
-    </p>
-</section>
-
-</main>
-<hr>
-<footer style="background-color: navy; color: white; text-align: center;
-padding: 8px;">
-    <b>Created by: Muzzammil Karim</b>
-</footer>
+    <hr>
 </body>
-
-
 </html>

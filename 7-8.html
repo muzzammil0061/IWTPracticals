@@ -1,166 +1,101 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Student Registration Form</title>
+    <title>CSE Course Information</title>
 </head>
-<body bgcolor="#f0f5ff">
-    <h1 align="center" style="background-color: navy; color: white;">
-        STUDENT REGISTRATION FORM
-    </h1>
+<body style="font-family: Arial; background-color: #fdf8ef; color: #222;">
+<header style="text-align: center; background-color: #dce6f1; padding: 8px;">
+    <h2>CHITKARA UNIVERSITY</h2>
+    <h3>Computer Science and Engineering</h3>
+</header>
+<hr>
+<nav style="text-align: center;">
+    <a href="#about">About</a> |
+    <a href="#courses">Courses</a> |
+    <a href="#table">Course Table</a> |
+    <a href="#student">Student Details</a>
 
-    <hr>
-    <h3>1. Personal Details</h3>
+</nav>
+<hr>
+<section id="about">
+    <h3>1. About the Department</h3>
     <p>
-        <b>Instructions:</b> Enter your correct personal information.
-        Your name, email and phone number will help identify your student
-        record. Use an active email address and a valid mobile number.
-    </p>
-    <table width="100%" cellpadding="6">
-        <tr>
-            <td width="50%">Full Name:<br>
-                <input type="text" name="name" size="30"
-                placeholder="Enter full name"><br>
-                <small>Write your name as it appears on official
-documents.</small>
-            </td>
-            <td>Email Address:<br>
-                <input type="email" name="email" size="30"
-                placeholder="example@gmail.com"><br>
-                <small>Use an email address that you check regularly.</small>
-            </td>
+        Computer Science and Engineering (CSE) focuses on computers,
+        programming and technology. Students learn to solve problems,
+        create software and understand how computer systems work. our
+department offers courses in programming, web development,web technologies
+and mathematics, preparing students for careers in software development, data
+analysis and IT.
+</section>
+
+<section id="courses">
+    <h3>2. Important Learning Areas</h3>
+    <ol>
+        <li><b>Programming in C</b>
+            <p>C programming introduces variables, data types, operators
+            and input/output. It helps students develop logical thinking
+            and write simple programs. c programming is the foundation
+            for many other programming languages.</p>
+        </li>
+        <li><b>Web Technologies</b>
+            <p>HTML is used to create webpages and organize content.
+            Headings, paragraphs, lists, tables and hyperlinks make
+            information clear and easy to navigate. It is base of web
+development. students learn to create and structure web content using HTML.
+</p>
+        </li>
+        <br>
+
+        <li><b>Mathematics</b>
+            <p>Mathematics develops calculation, reasoning and
+            problem-solving skills. These concepts are useful in
+            programming, algorithms and computer applications. mathematics
+provides the theoretical foundation for many computer science concepts. it
+builds a strong foundation for understanding complex computational
+problems.</p>
+        </li>
+    </ol>
+</section>
+<section id="table">
+    <h3>3. Course Information Table</h3>
+    <table border="1" cellpadding="6" cellspacing="0" width="100%">
+        <tr style="background-color: #dce6f1;">
+            <th>Subject</th>
+            <th>Topics Covered</th>
+            <th>Learning Outcome</th>
         </tr>
         <tr>
-            <td>Phone Number:<br>
-                <input type="tel" name="phone" size="30"
-                placeholder="Enter mobile number"><br>
-                <small>Provide a contact number for important
-updates.</small>
-            </td>
-            <td>Date of Birth:<br>
-                <input type="date" name="dob"><br>
-                <small>Select your correct date of birth.</small>
-            </td>
+            <td>C Programming</td>
+            <td>Variables, operators, input/output</td>
+            <td>Writing basic programs</td>
         </tr>
         <tr>
-            <td>Create Password:<br>
-                <input type="password" name="password" size="30"
-                placeholder="Create password"><br>
-                <small>Choose a password that is difficult to guess.</small>
-            </td>
-            <td>Gender:<br>
+            <td>Web Technologies</td>
+            <td>HTML, lists, tables, links</td>
+            <td>Creating webpages</td>
+        </tr>
+        <tr>
+            <td>Mathematics</td>
+            <td>Calculations and logical problems</td>
+            <td>Analytical thinking</td>
 
-
-                 <input type="radio" name="gender"> Male
-                 <input type="radio" name="gender"> Female
-                 <input type="radio" name="gender"> Other<br>
-                 <small>Select one suitable option.</small>
-             </td>
-         </tr>
-         <tr>
-             <td>Father's Name:<br>
-                 <input type="text" name="father" size="30"
-                 placeholder="Enter father's name"><br>
-                 <small>Enter the name of your parent or guardian.</small>
-             </td>
-             <td>Blood Group:<br>
-                 <select name="blood">
-                     <option>Select Blood Group</option>
-                     <option>A+</option>
-                     <option>A-</option>
-                     <option>B+</option>
-                     <option>B-</option>
-                     <option>O+</option>
-                     <option>O-</option>
-                     <option>AB+</option>
-                     <option>AB-</option>
-                 </select><br>
-                 <small>Select your known blood group, if available.</small>
-             </td>
-         </tr>
-     </table>
-     <hr>
-     <h3>2. Academic Details</h3>
-     <p>
-         <b>Instructions:</b> Add your educational information to help
-         the college understand your academic background. Select the
-         course you are studying and enter your previous results.
-     </p>
-     <table width="100%" cellpadding="6">
-         <tr>
-             <td width="50%">Select Course:<br>
-                 <select name="course">
-                     <option>Select Course</option>
-                     <option>B.Tech CSE</option>
-                     <option>B.Tech IT</option>
-                     <option>BCA</option>
-                     <option>BBA</option>
-                 </select><br>
-                 <small>Choose your current course of study.</small>
-             </td>
-             <td>Previous Qualification:<br>
-                 <select name="qualification">
-                     <option>Select Qualification</option>
-                     <option>10th Passed</option>
-                     <option>12th Passed</option>
-                     <option>Diploma</option>
-                 </select><br>
-                 <small>Select your highest completed qualification.</small>
-             </td>
-
-
-            </tr>
-            <tr>
-                <td>Roll Number:<br>
-                    <input type="text" name="roll" size="30"
-                    placeholder="Enter roll number"><br>
-                    <small>Enter your college roll number, if assigned.</small>
-                </td>
-                <td>12th Percentage:<br>
-                    <input type="number" name="percentage" min="0" max="100"
-                    placeholder="Enter percentage"><br>
-                    <small>Enter your percentage out of 100.</small>
-                </td>
-            </tr>
-            <tr>
-                <td>Admission Year:<br>
-                    <select name="year">
-                        <option>Select Year</option>
-
-                       <option>2025</option>
-
-                       <option>2026</option>
-
-                       <option>2027</option>
-
-                </select><br>
-                <small>Select the year in which you joined college.</small>
-            </td>
-            <td>Mode of Study:<br>
-                <input type="radio" name="mode"> Regular
-                <input type="radio" name="mode"> Distance<br>
-                <small>Choose the mode in which you attend your
-course.</small>
-            </td>
         </tr>
     </table>
-    <hr>
-    <h3>4. Feedback and Suggestions</h3>
+</section>
+<section>
+    <h3>4. Useful Link</h3>
     <p>
-        Your feedback helps us understand student expectations.
-        You can mention your learning goals, activities you want
-        to join, or suggestions for improving college life.
+
+        Visit the
+        <a href="https://www.chitkara.edu.in/" target="_blank">
+            Official Chitkara University Website
+        </a>
+        for university information and academic updates.
     </p>
-    <textarea name="feedback" rows="3" cols="65"
-    placeholder="Write your feedback or suggestions here"></textarea>
-    <p align="center">
-        <input type="submit" value="Submit Form">
+</section>
 
-            &nbsp;&nbsp;
-
-            <input type="reset" value="Reset Form">
-
-     </p>
-
-    <hr>
+<footer style="text-align: center; background-color: #dce6f1; padding: 5px;">
+    <p>Chitkara University | Learn, Create and Innovate</p>
+    </footer>
 </body>
 </html>
