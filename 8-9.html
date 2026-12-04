@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Enhanced Student Registration Form</title>
+</head>
+<body bgcolor="#f0f5ff">
+    <h1 align="center" style="background-color: navy; color: white;">
+        STUDENT REGISTRATION FORM</h1><hr>
+    <h3>1. Personal Details</h3>
+    <p>Enter your correct personal information. Make sure your name,
+        email address and phone number are correct before continuing.</p>
+    <form> <table width="100%" cellpadding="6">
+            <tr>
+                <td width="50%">Full Name <font color="red">*</font><br>
+                    <input type="text" name="name" size="30"
+                    placeholder="Enter full name"
+                    required minlength="3" maxlength="40"
+                    pattern="[A-Za-z ]+"
+                    title="Enter at least 3 letters using letters and spaces
+only"><br><small>Use letters and spaces only, minimum 3 characters.</small>
+                </td>
+                <td>Email Address <font color="red">*</font><br>
+                    <input type="email" name="email" size="30"
+                    placeholder="example@gmail.com"
+                    required maxlength="50"><br>
+                    <small>Enter a valid email address.</small>
+                </td></tr>
+            <tr>
+                <td>Phone Number <font color="red">*</font><br>
+                    <input type="tel" name="phone" size="30"
+                    placeholder="10-digit mobile number"
+                    required pattern="[0-9]{10}" maxlength="10"><br>
+                    <small>Enter exactly 10 digits without spaces.</small>
+                </td>
+                <td>Date of Birth <font color="red">*</font><br>
+                    <input type="date" name="dob"
+                    required max="2026-10-21"><br>
+                    <small>Select your correct date of birth.</small>
+                </td>
+            </tr>
+            <tr>
+                <td>Create Password <font color="red">*</font><br>
+                    <input type="password" name="password" size="30"
+                    placeholder="Create password"
+                    required minlength="8" maxlength="20"
+                    pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9]).{8,20}"
+                    title="Use 8-20 characters with uppercase, lowercase and
+a number"><br>
+
+                  <small>Use 8-20 characters with uppercase, lowercase
+                  and at least one number.</small>
+              </td>
+              <td>Gender <font color="red">*</font><br>
+                  <input type="radio" name="gender" value="Male" required>
+Male
+                  <input type="radio" name="gender" value="Female"> Female
+                  <input type="radio" name="gender" value="Other">
+Other<br>
+                   <small>Select one suitable option.</small>
+               </td>
+           </tr>
+           <tr>
+               <td>Father's Name:<br>
+                   <input type="text" name="father" size="30"
+                   placeholder="Enter father's name"
+                   minlength="3" maxlength="40"
+                   pattern="[A-Za-z ]+"
+                   title="Use letters and spaces only"><br>
+                   <small>Enter your parent or guardian's name.</small>
+               </td>
+               <td>Blood Group:<br>
+                   <select name="blood">
+                       <option value="">Select Blood Group</option>
+                       <option>A+</option>
+                       <option>A-</option>
+                       <option>B+</option>
+                       <option>B-</option>
+                       <option>O+</option>
+                       <option>O-</option>
+                       <option>AB+</option>
+                       <option>AB-</option>
+                   </select><br>
+                   <small>Select your blood group if known.</small>
+               </td>
+           </tr>
+       </table>
+       <hr>
+       <h3>2. Academic Details</h3>
+       <p>
+           Provide your educational information. Select your course
+           and enter your previous academic details carefully.
+       </p>
+       <table width="100%" cellpadding="6">
+           <tr>
+               <td width="50%">Select Course <font color="red">*</font><br>
+                   <select name="course" required>
+                       <option value="">Select Course</option>
+                       <option>B.Tech CSE</option>
+                       <option>B.Tech IT</option>
+                       <option>BCA</option>
+                       <option>BBA</option>
+                   </select><br>
+                   <small>Choose your current course of study.</small>
+               </td>
+               <td>Previous Qualification <font color="red">*</font><br>
+
+
+                    <select name="qualification" required>
+                        <option value="">Select Qualification</option>
+                        <option>10th Passed</option>
+                        <option>12th Passed</option>
+                        <option>Diploma</option>
+                    </select><br>
+                    <small>Select your highest completed
+qualification.</small>
+                </td>
+            </tr>
+            <tr>
+                <td>Roll Number:<br>
+                    <input type="text" name="roll" size="30"
+                    placeholder="Enter roll number"
+                    maxlength="15" pattern="[A-Za-z0-9-]+"
+                    title="Use letters, numbers or hyphens"><br>
+                    <small>Enter your assigned college roll number.</small>
+                </td>
+                <td>12th Percentage <font color="red">*</font><br>
+                    <input type="number" name="percentage"
+                    min="0" max="100" step="0.01"
+                    placeholder="Enter percentage" required><br>
+                    <small>Enter a percentage between 0 and 100.</small>
+                </td> </tr><tr>
+                <td>Admission Year <font color="red">*</font><br>
+                    <select name="year" required>
+                        <option value="">Select Year</option>
+                        <option>2025</option>
+                        <option>2026</option>
+                        <option>2027</option>
+                    </select><br>
+                    <small>Select your year of admission.</small>
+                </td>
+                <td>Mode of Study <font color="red">*</font><br>
+                    <input type="radio" name="mode" value="Regular"
+required>Regular
+                    <input type="radio" name="mode" value="Distance">
+Distance<br>
+                    <small>Select your mode of study.</small>
+                </td> </tr>
+        </table>
+        <h3>4. Feedback and Suggestions</h3>
+        <p>Share your learning goals, college activity interests
+            or suggestions for improving student life.</p>
+        <textarea name="feedback" rows="3" cols="65"
+        placeholder="Write your feedback here"
+        minlength="5" maxlength="300"></textarea>
+        <input type="checkbox" name="confirm" value="yes" required>
+        I confirm that the information provided above is correct.
+        <p align="center">
+            <input type="submit" value="Submit Form">
+            &nbsp;&nbsp;
+            <input type="reset" value="Reset Form">
+        </p>
+        <hr>
+    </form>
+
+
+</body>
+</html>
