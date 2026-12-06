@@ -1,0 +1,144 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fce4ec;
+    color: #333333;
+    padding: 10px;
+    font-size: 12px;
+}
+
+.profile-container {
+    background-color: white;
+    border: 2px solid #c2185b;
+    padding: 10px;
+}
+
+#profile-header {
+    background-color: #880e4f;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-bottom: 8px;
+}
+
+h1 {
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+h2 {
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.tagline {
+    color: #ffe0ec;
+    font-weight: bold;
+}
+
+.college {
+    color: white;
+    margin-top: 4px;
+}
+
+.section {
+    background-color: #fff7fa;
+    border: 1px solid #c2185b;
+    padding: 8px;
+    margin-bottom: 7px;
+}
+
+.section h3 {
+    background-color: #c2185b;
+    color: white;
+    padding: 6px;
+    margin-bottom: 7px;
+    font-size: 14px;
+}
+
+p {
+    color: #444444;
+    line-height: 1.4;
+    margin-bottom: 4px;
+}
+
+.subject {
+    background-color: #f8bbd0;
+    color: #880e4f;
+    padding: 6px;
+    margin-bottom: 4px;
+}
+
+.skills {
+    background-color: #fce4ec;
+    padding: 7px;
+    margin-top: 5px;
+}
+
+.hobbies {
+    background-color: #f3e5f5;
+    padding: 7px;
+}
+
+.objective {
+    background-color: #fce4ec;
+    padding: 8px;
+    text-align: justify;
+    border-left: 4px solid #c2185b;
+    margin-top: 5px;
+}
+
+.selector-box {
+    background-color: #f8bbd0;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.demo {
+    color: #880e4f;
+}
+
+.highlight {
+    background-color: yellow;
+    padding: 3px;
+}
+
+#special {
+    color: blue;
+    font-weight: bold;
+}
+
+p[data-type="demo"] {
+    color: green;
+    font-weight: bold;
+}
+
+p.demo.highlight {
+    color: purple;
+    font-weight: bold;
+}
+
+p.demo#priority {
+    color: red;
+    background-color: #ffcdd2;
+    font-weight: bold;
+    padding: 4px;
+}
+
+footer {
+    background-color: #880e4f;
+    color: white;
+    text-align: center;
+    padding: 8px;
+}
+
+footer p {
+    color: white;
+    font-weight: bold;
+}
