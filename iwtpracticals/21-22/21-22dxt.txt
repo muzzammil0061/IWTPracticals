@@ -1,0 +1,16 @@
+WEB TECHNOLOGY PRACTICAL
+Experiment 21-22
+Style a Webpage Using Inline, Internal, and External CSS
+Aim
+To create and style a webpage using inline, internal, and external CSS while demonstrating selectors, colors, units, typography, and basic text styling.
+Procedure
+Create an HTML page with a heading, paragraphs, and a few content sections.
+Apply inline CSS to one element using the style attribute.
+Add internal CSS inside a <style> element in the document head.
+Create a separate CSS file and link it using the <link rel="stylesheet"> element.
+Use selectors to style text and page elements with colors, font sizes, margins, and padding.
+Open the page in a browser and verify that all three CSS methods are applied.
+Conclusion
+The webpage was styled successfully using inline, internal, and external CSS. Selectors, colors, units, and typography were demonstrated.
+Name	Muzzammil
+Roll Number	2610990061

@@ -1,0 +1,16 @@
+WEB TECHNOLOGY PRACTICAL
+Experiment 17-18
+Create a College/Student Portal Webpage with Usable Navigation
+Aim
+To create a college/student portal webpage with organized navigation, structured content sections, buttons, forms, and feedback messages while applying basic UI/UX principles.
+Procedure
+Create the HTML page and add a portal header with the college or student portal name.
+Build a clear navigation menu with links such as Home, Courses, Notices, Student Services, and Contact.
+Organize the main content into sections with descriptive headings and readable text.
+Add a simple form or search area and clearly labeled buttons.
+Include a feedback or notice message to inform users about portal updates.
+Check the webpage for consistent layout, understandable labels, and easy navigation.
+Conclusion
+The college/student portal webpage was created with organized sections and intuitive navigation based on basic UI/UX principles.
+Name	Muzzammil
+Roll Number	2610990061

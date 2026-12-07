@@ -1,0 +1,16 @@
+WEB TECHNOLOGY PRACTICAL
+Experiment 29-30
+Create a Responsive News Portal Webpage
+Aim
+To create a responsive news portal webpage for mobile phones, tablets, and desktops using viewport units, relative units, breakpoints, and media queries.
+Procedure
+Create a news webpage with a header, navigation menu, main news section, and article cards.
+Add suitable content and use relative units such as %, rem, or vw for flexible sizing.
+Include the viewport meta tag for proper scaling on mobile devices.
+Use CSS media queries to adjust the layout at different screen widths.
+Modify the number of columns, font sizes, and navigation layout for smaller screens.
+Test the page at desktop, tablet, and mobile widths to verify responsive behavior.
+Conclusion
+The news portal webpage was created with responsive styling using relative units, breakpoints, and media queries.
+Name	Muzzammil
+Roll Number	2610990061

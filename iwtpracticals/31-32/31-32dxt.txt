@@ -1,0 +1,16 @@
+WEB TECHNOLOGY PRACTICAL
+Experiment 31-32
+Develop a Webpage Using CSS Pseudo-Classes and Pseudo-Elements
+Aim
+To develop a webpage using CSS pseudo-classes and pseudo-elements, including ::before and ::after, to add decorative or functional content without modifying HTML.
+Procedure
+Create an HTML webpage with headings, paragraphs, links, and content sections.
+Use pseudo-classes such as :hover, :active, :focus, or :first-child to style elements in specific states.
+Apply ::before to insert decorative content before a selected element.
+Apply ::after to insert decorative content after a selected element.
+Use CSS properties such as content, color, background, and spacing to style the inserted content.
+Open the webpage and test the hover, focus, and other pseudo-class effects.
+Conclusion
+The webpage was developed using CSS pseudo-classes and pseudo-elements. The ::before and ::after selectors added decorative content without changing the HTML.
+Name	Muzzammil
+Roll Number	2610990061

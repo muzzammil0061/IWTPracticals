@@ -1,0 +1,16 @@
+WEB TECHNOLOGY PRACTICAL
+Experiment 5-6
+Build a Department Webpage Using Semantic HTML5
+Aim
+To design a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+Procedure
+Create the HTML5 document structure and set an appropriate page title.
+Use <header> for the department name and introductory heading.
+Create a <nav> section containing links such as Home, About, Courses, and Contact.
+Use <section> to organize department information and <article> for a separate content block.
+Add an <aside> for related details such as announcements or department highlights.
+Finish with a <footer> containing contact or copyright information, then open the page in a browser.
+Conclusion
+The department webpage was developed using semantic HTML5 elements. Content is organized clearly into meaningful sections.
+Name	Muzzammil
+Roll Number	2610990061

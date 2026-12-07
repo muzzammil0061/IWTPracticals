@@ -1,0 +1,16 @@
+WEB TECHNOLOGY PRACTICAL
+Experiment 7-8
+Develop a Course Information Webpage
+Aim
+To develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+Procedure
+Create a basic HTML page with a title and a main heading for course information.
+Add a navigation menu with links to sections such as Overview, Subjects, Schedule, and Contact.
+Use an unordered list to show course features and an ordered list to show learning steps.
+Create a nested list to group subjects under semesters or categories.
+Insert a table with course names, duration, and related details.
+Add relevant hyperlinks and test the navigation and links in the browser.
+Conclusion
+The course information webpage was created successfully using lists, a table, hyperlinks, and navigation links.
+Name	Muzzammil
+Roll Number	2610990061

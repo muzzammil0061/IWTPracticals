@@ -1,0 +1,16 @@
+WEB TECHNOLOGY PRACTICAL
+Experiment 3-4
+Create a Basic HTML5 Personal Profile Webpage
+Aim
+To create a basic personal profile webpage using HTML5 and demonstrate document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+Procedure
+Create a new HTML file and write the basic HTML5 structure using <!DOCTYPE html>, <html>, <head>, and <body>.
+Add a suitable page title in the <title> element and use headings to display the profile heading.
+Write profile information using paragraphs, and apply text formatting tags such as <b>, <strong>, <i>, and <u> where appropriate.
+Add an HTML comment to explain a section of the code.
+Insert a hyperlink using the <a> tag and save the file with an .html extension.
+Open the file in a browser and check that the headings, text, formatting, and link appear correctly.
+Conclusion
+A basic HTML5 personal profile webpage was created successfully. The page demonstrates document structure, text formatting, comments, and hyperlinks.
+Name	Muzzammil
+Roll Number	2610990061

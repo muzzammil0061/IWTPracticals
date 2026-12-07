@@ -1,0 +1,16 @@
+WEB TECHNOLOGY PRACTICAL
+Experiment 25-26
+Design a Product/Service Card Layout Using CSS Box Model
+Aim
+To design a product or service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+Procedure
+Create an HTML webpage containing multiple product or service cards.
+Add a title, image or visual placeholder, product name, description, and price or service detail to each card.
+Set width and height for the cards and use padding to space content inside them.
+Apply borders and background colors to distinguish each card.
+Use margins to create spacing between cards and set box-sizing: border-box.
+Arrange the cards in a neat layout and inspect the spacing and dimensions in the browser.
+Conclusion
+A product/service card layout was designed using the CSS box model properties, including margin, padding, border, dimensions, background, and box-sizing.
+Name	Muzzammil
+Roll Number	2610990061

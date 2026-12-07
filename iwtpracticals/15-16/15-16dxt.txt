@@ -1,0 +1,16 @@
+WEB TECHNOLOGY PRACTICAL
+Experiment 15-16
+Prepare an Online College Course Webpage with SEO Basics
+Aim
+To prepare an online college course webpage using meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+Procedure
+Create the HTML5 structure and add a descriptive page title.
+Include suitable meta charset and viewport tags in the <head> section.
+Add a meta description that briefly explains the course webpage.
+Link a favicon using the <link> element.
+Organize webpage content with semantic elements and a clear heading hierarchy.
+Use descriptive text and meaningful links, then open the webpage to verify the title and layout.
+Conclusion
+An online college course webpage was prepared with meta tags, a favicon reference, semantic structure, and basic SEO practices.
+Name	Muzzammil
+Roll Number	2610990061

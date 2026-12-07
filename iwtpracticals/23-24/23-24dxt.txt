@@ -1,0 +1,16 @@
+WEB TECHNOLOGY PRACTICAL
+Experiment 23-24
+Create a Student Profile Webpage Using CSS Selectors
+Aim
+To create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity and inheritance.
+Procedure
+Create an HTML student profile page with sections such as personal details, education, skills, and interests.
+Use element selectors to style common HTML elements such as headings and paragraphs.
+Assign class attributes to related elements and style them using class selectors.
+Assign an ID to a unique section and apply styling using an ID selector.
+Use attribute or combined selectors to style selected elements, and observe specificity and inheritance.
+Open the page in a browser and verify that each selector applies the intended style.
+Conclusion
+The student profile webpage was created and styled using different CSS selectors. Specificity and inheritance were demonstrated.
+Name	Muzzammil
+Roll Number	2610990061

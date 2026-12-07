@@ -1,0 +1,16 @@
+WEB TECHNOLOGY PRACTICAL
+Experiment 11-12
+Create an HTML5 Student Registration Form
+Aim
+To create an online student registration form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+Procedure
+Create an HTML5 document and add a heading for Student Registration.
+Use <form> to define the registration form.
+Add text fields for name and other personal details, and a password field where required.
+Use radio buttons for single-choice options and checkboxes for multiple-choice options.
+Create a dropdown list using <select> and <option>, and a text area for address or comments.
+Add Submit and Reset buttons, then open the form in a browser to verify the controls.
+Conclusion
+An HTML5 student registration form was created with the required form controls and buttons.
+Name	Muzzammil
+Roll Number	2610990061

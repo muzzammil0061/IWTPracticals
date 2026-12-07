@@ -1,0 +1,16 @@
+WEB TECHNOLOGY PRACTICAL
+Experiment 9-10
+Create a College Event Webpage with Multimedia
+Aim
+To create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+Procedure
+Create an HTML5 page and add the college event title, heading, and brief introduction.
+Insert event images using the <img> tag and provide meaningful alt attributes.
+Add an audio section using the <audio> element with controls.
+Add a video section using the <video> element with controls and suitable dimensions.
+Arrange the multimedia content with headings and short descriptions.
+Save the file and test that images display and audio/video controls work in the browser.
+Conclusion
+The college event webpage was created with images, audio, and video using HTML5 multimedia elements.
+Name	Muzzammil
+Roll Number	2610990061

@@ -1,0 +1,16 @@
+WEB TECHNOLOGY PRACTICAL
+Experiment 27-28
+Develop a Responsive Food Menu/Product Catalogue Using Flexbox
+Aim
+To develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+Procedure
+Create an HTML page with a heading and a set of food menu or product items.
+Place the items inside a container and set display: flex.
+Use justify-content and align-items to control alignment and spacing.
+Apply flex-direction and flex-wrap to arrange items and allow wrapping.
+Set suitable widths or flex values for the individual cards.
+Resize the browser window and check that the items rearrange neatly.
+Conclusion
+The food menu/product catalogue was developed using Flexbox. Alignment, spacing, direction, wrapping, and sizing were implemented.
+Name	Muzzammil
+Roll Number	2610990061

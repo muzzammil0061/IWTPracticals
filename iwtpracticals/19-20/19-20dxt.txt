@@ -1,0 +1,16 @@
+WEB TECHNOLOGY PRACTICAL
+Experiment 19-20
+Improve the College/Student Webpage with Accessibility Features
+Aim
+To improve a college/student webpage using semantic HTML, meaningful labels, image alternative text, accessible form controls, keyboard navigation, and accessibility features.
+Procedure
+Review the existing college/student webpage structure.
+Use semantic HTML elements to organize the page content.
+Add meaningful alt text to informative images.
+Connect form labels to their input fields using the for and id attributes.
+Ensure links and buttons have clear text and can be reached using the keyboard.
+Test the webpage by navigating with the keyboard and checking that content and controls are understandable.
+Conclusion
+The webpage was improved with accessibility features such as semantic elements, labels, alt text, and keyboard-friendly navigation.
+Name	Muzzammil
+Roll Number	2610990061

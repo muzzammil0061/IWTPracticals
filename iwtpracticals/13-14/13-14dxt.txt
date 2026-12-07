@@ -1,0 +1,16 @@
+WEB TECHNOLOGY PRACTICAL
+Experiment 13-14
+Enhance the Student Registration Form with Validation
+Aim
+To enhance a student registration form by implementing HTML5 validation attributes such as required, pattern, min, max, minlength, maxlength, and email.
+Procedure
+Open the student registration form created in the previous experiment.
+Set required on fields that must be completed before submission.
+Use input type="email" to validate email address format.
+Apply minlength and maxlength to text fields and suitable min and max values to numeric fields.
+Use the pattern attribute where a specific input format is needed.
+Test the form with empty, incorrect, and valid values to observe browser validation messages.
+Conclusion
+The registration form was enhanced with HTML5 validation. The browser checks required fields and input formats before submission.
+Name	Muzzammil
+Roll Number	2610990061
